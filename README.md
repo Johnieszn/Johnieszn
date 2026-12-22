@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá, eu sou o João!
 
-<!--
-**Johnieszn/Johnieszn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+E a minha vida mudou quando eu tinha quatro anos e ganhei meu primeiro videogame, um PlayStation 2. Foi ali que nasceu a minha paixão por histórias e tecnologias.
 
-Here are some ideas to get you started:
+Eu sempre costumei jogar sozinho, até que um dia eu estava procurando com os meus amigos alguma coisa pra gente jogar em grupo. E descobrimos o RPG de mesa. A partir dali foi mágico pra mim, porque no meu grupo era eu quem escrevia as histórias e planejava as mecânicas e sistemas do jogo, porque eu sempre gostei mais dessa parte do que de jogar de fato. Era a forma que eu tinha de expressar minha criatividade, porque eu sempre fui uma criança assim.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+E nessa de ir mexendo no computador e descobrindo as coisas, eu me deparei com edição de vídeos. Quando eu tinha 17 anos eu me tornei editor de vídeos e trabalhei no mercado de marketing digital em diversas áreas.
+
+Mas o que mais me marcou dessa primeira fase foi o dia que eu descobri que eu podia ganhar dinheiro escrevendo campanhas de marketing. Eu fui correndo atrás de estudar pra virar um copywriter, que é esse profissional que trabalha com escrita persuasiva. E na época me deu muito medo, porque a formação que eu queria custava mais ou menos cinco vezes o meu salário. Foi bem assustador, mas rapidinho eu consegui a minha primeira vaga de júnior, o que facilitou bastante as coisas.
+
+E dentro do marketing, a coisa que mais me interessou sempre foi entender como as coisas funcionavam de fato: a estrutura das campanhas, analisar os resultados, entender o que os dados estavam dizendo e o que eu podia fazer pra alterar aqueles resultados e melhorar o processo do que estava sendo feito.
+
+Foi inclusive numa dessas que uma vez eu saí um pouquinho da minha função e identifiquei um processo que era muito demorado, muito manual e criei dois agentes de IA com ChatGPT pra poder acelerar aquele processo, o que reduziu em mais de 90% o tempo que a gente gastava pra produzir aquele produto. Então foi muito legal, porque eu nunca deixei de gostar de tecnologia.
+
+E no lado pessoal da minha vida, eu troquei o videogame pelo computador, porque era mais fácil de eu poder entender como os sistemas funcionavam, como os jogos, os computadores e as histórias funcionavam, porque isso sempre me fascinou. E eu cheguei até mesmo a montar o meu próprio computador.
+
+E isso foi criando em mim um desejo de criar alguma coisa própria, um sistema próprio. É uma ideia que hoje amadureceu pra um projeto de algum dia fazer um jogo próprio meu.
+
+E foi por isso que eu comecei a faculdade de Análise e Desenvolvimento de Sistemas e fui me aprofundando por fora em algumas coisas como Java, lógica de programação, SQL, que são coisas que a faculdade não se aprofundou tanto.
+
+Até que ficou claro pra mim que o que eu quero hoje é uma transição de carreira pra área de tecnologia. E é por isso que eu saí da empresa de marketing que eu estava pra poder me concentrar 100% nos meus estudos e poder começar a minha carreira nessa área.
