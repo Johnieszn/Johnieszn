@@ -19,3 +19,39 @@ E isso foi criando em mim um desejo de criar alguma coisa própria, um sistema p
 E foi por isso que eu comecei a faculdade de Análise e Desenvolvimento de Sistemas e fui me aprofundando por fora em algumas coisas como Java, lógica de programação, SQL, que são coisas que a faculdade não se aprofundou tanto.
 
 Até que ficou claro pra mim que o que eu quero hoje é uma transição de carreira pra área de tecnologia. E é por isso que eu saí da empresa de marketing que eu estava pra poder me concentrar 100% nos meus estudos e poder começar a minha carreira nessa área.
+
+# Onde estou hoje
+
+Hoje sou estudante de Análise e Desenvolvimento de Sistemas e estou direcionando meus estudos para o desenvolvimento de software.
+
+Tenho dedicado boa parte do meu tempo a estudar programação, principalmente Java, aprofundando meus conhecimentos em lógica de programação, Programação Orientada a Objetos e desenvolvimento de aplicações. Também estudo SQL e Git, buscando construir uma base sólida para minha carreira como desenvolvedor.
+
+# Meus projetos
+
+Gosto de aprender colocando a mão na massa. Por isso, procuro transformar o que estudo em pequenos projetos, experimentando ideias e tentando construir soluções próprias.
+
+Alguns dos projetos que desenvolvi:
+
+Sistema RPG: um sistema de gerenciamento de personagens e grupos desenvolvido em Java, inspirado no meu interesse por RPG de mesa.
+
+Sistema de Gestão Educacional: projeto desenvolvido em Java para praticar conceitos de Programação Orientada a Objetos.
+
+Sistema de Biblioteca: sistema de gerenciamento de livros desenvolvido em C, com funcionalidades de cadastro, pesquisa e ordenação.
+
+# Tecnologias e ferramentas
+
+Atualmente, meus estudos estão concentrados em:
+
+Java: minha principal linguagem de estudo, com foco em Programação Orientada a Objetos.
+
+SQL: fundamentos de bancos de dados e consultas.
+
+Git e GitHub: versionamento e gerenciamento de projetos.
+
+Também estou começando a estudar desenvolvimento de APIs e o framework Spring, buscando ampliar meus conhecimentos no ecossistema Java.
+
+# Objetivo profissional
+
+Meu objetivo agora é iniciar minha carreira como desenvolvedor de software, começando por uma oportunidade de estágio.
+
+Quero fazer parte de uma equipe onde eu possa aprender com profissionais mais experientes, contribuir com o que já sei e continuar desenvolvendo minhas habilidades. Estou especialmente interessado em entender como o desenvolvimento de software acontece na prática, desde a concepção de uma solução até sua implementação.
